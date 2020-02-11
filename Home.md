@@ -10,5 +10,8 @@ ABCs and Interface notes
  * http://www.voidspace.org.uk/python/articles/duck_typing.shtml
 
 Strongly Typed in Python3.6
-* https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b
-* https://realpython.com/python-type-checking/
+ * https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b
+ * https://realpython.com/python-type-checking/
+
+Packages
+ * https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html
