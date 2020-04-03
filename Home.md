@@ -58,3 +58,12 @@ No capital letters and separated by underscores
 
 ## File Names:
 No capital letters and separated by underscores
+
+
+# Dataset Language
+
+*Training* -> normal data used to train models
+
+*Validation* -> used to fit hyperparameters; so in our case, used to set fitness if we have models to train (otherwise we only have trianing)
+
+*Testing* -> the dataset external to the whole evolutionary process. Used to test final performance after all evolution done.
