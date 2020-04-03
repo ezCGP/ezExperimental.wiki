@@ -15,3 +15,15 @@ Strongly Typed in Python3.6
 
 Packages
  * https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html
+
+Going to try and do "absolute imports" with respect to the root directory where main.py exists, then also add sys.path of the root directory to each file so that the user can import individual files for their own testing without erroring or without having to run from the root directory.
+
+Ex:
+Root -> ParentDir -> file1.py + ChildDir -> file2.py
+
+in file1.py to import file2.py:
+```
+sys.path.append(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+from ParentDir.ChildDir import file2
+file2.whatever()
+```
