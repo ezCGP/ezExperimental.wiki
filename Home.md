@@ -37,7 +37,7 @@ Start with capital letters and camelcase. Abstract classes should not have under
 
 Ex:
 ```
-class BlockEvaluate(ABC):
+class BlockEvaluate_Abstract(ABC):
     pass
 
 class BlockEvaluate_TensorFlow(BlockEvaluate):
