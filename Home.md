@@ -98,4 +98,19 @@ from parentdir.file1 import method1
 # use 3# for establishing sections into the code and 1# for general comments.
 # include 2 empty lines between methods in a file
 # include 3 empty lines between classes
+
+def my_funct(pos_arg0, pos_arg1: dtype, kwd_arg0=None):
+    '''
+    input description + dtypes
+
+    output description + dtypes
+
+    description of func
+    '''
+
+my_dict = {key0: val0}
+my_var = value
+
+if my_var >= other_value:
+    pass
 ```
