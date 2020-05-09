@@ -67,3 +67,36 @@ No capital letters and separated by underscores
 *Validation* -> used to fit hyperparameters; so in our case, used to set fitness if we have models to train (otherwise we only have trianing)
 
 *Testing* -> the dataset external to the whole evolutionary process. Used to test final performance after all evolution done.
+
+
+# Start new py file
+...based off the import rules mentioned earlier, going to adopt the following protocol
+
+```
+'''
+root/parentdir/parentdir2/filename.py
+
+Overview:
+overview of what will/should be in this file and how it interacts with the rest of the code
+
+Rules:
+mention any assumptions made in the code or rules about code structure should go here
+'''
+
+### packages
+import ...
+
+### sys relative to root dir
+import sys
+from os.path import dirname, realpath
+sys.path.append(dirname(dirname(dirname(realpath(__file__))))) #one 'dirname' for every parentdir including root
+
+### absolute imports wrt root
+from parentdir.file1 import method1
+
+### rest of the code goes below
+# use 3# for establishing sections into the code and 1# for general comments.
+# include 2 empty lines between methods in a file
+# include 1 empty line between methods of a class
+# include 3 empty lines between classes
+```
