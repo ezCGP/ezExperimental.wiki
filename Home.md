@@ -97,6 +97,5 @@ from parentdir.file1 import method1
 ### rest of the code goes below
 # use 3# for establishing sections into the code and 1# for general comments.
 # include 2 empty lines between methods in a file
-# include 1 empty line between methods of a class
 # include 3 empty lines between classes
 ```
