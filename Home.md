@@ -114,3 +114,17 @@ my_var = value
 if my_var >= other_value:
     pass
 ```
+
+# logging
+Order of levels:
+1. debug
+2. info
+3. warning
+4. error
+5. critical
+
+Note, each logging.DEBUG (or other level) actually returns a number like 10, 20, 30, 40, 50
+
+Generally I'll try to add a logging.debug statement at the beginning of every function saying which method we're inside of and what the arguments are. If the method has to do with mating, mutating, evaluating (including setting active nodes and need_evaluate) are going to be upgraded from debug to logging.info.
+
+Try to include the individual_material.id or the block_material.id if available...at the very least the block_definition.material if not associated with a block_material instance.
